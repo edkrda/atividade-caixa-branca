@@ -342,7 +342,7 @@ O fluxo de execução considera:
 
 ### Grafo de Fluxo de Controle
 
-![Grafo processar](diagramas/grafo_processar.png.png)
+![Grafo processar](diagramas/grafo_processar.png)
 
 [Consultar arquivo editável](diagramas/grafo_processar.drawio)
 
