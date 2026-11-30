@@ -12,7 +12,7 @@
 **RA:** 249607  
 **Curso:** Análise e Desenvolvimento de Sistemas  
 **Instituição:** Centro Universitário Facens  
-**Disciplina:** Qualidade de Software  
+**Disciplina:** UX/UI e Testes de Software
 **Professor:** Daniel Ohata  
 **Semestre:** 2026.2
 
